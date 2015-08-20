@@ -10,3 +10,10 @@ Make sure you read the [general information](https://docs.google.com/document/d/
 
 ![](wiki/map.png)
 
+## Schedule
+
+The schedule is available [here](https://docs.google.com/spreadsheets/d/1nEpX0Xc6jtl5pbOWdZbIe5l36X_87pChJPEqpAbDcbg/pubhtml?gid=0&single=true).
+
+# Lectures
+
+
