@@ -12,9 +12,11 @@ Make sure you read the [general information](https://docs.google.com/document/d/
 
 # Schedule
 
-The schedule is available [here](https://docs.google.com/spreadsheets/d/1nEpX0Xc6jtl5pbOWdZbIe5l36X_87pChJPEqpAbDcbg/pubhtml?gid=0&single=true).
+The school's programme is composed of morning research presentations by leading academics in their fields, followed by hands-on programming tutorials to get to know the software components being used to program the robots. The afternoons are dedicated to programming in teams to solve tasks on the robot during the course of the summer school. In these teams of 6-7 you will be working with one of four mobile Scitos G5 platform, equipped with two Kinect sensors, SICK Laser Scanner, Touch screen, pan-tilt camera, speakers, microphone, an actuated head for human-robot interaction, and a differential drive to go about. 
 
-## Day 1 - 28/8: Mapping and Navigation
+You will be working together to implement challenging tasks (in C++ or Python), cumulating in the opportunity to present your achievements and yourself to the participants of the ECMR conference during a dedicated poster and demonstration session at the ECMR welcome reception.
+
+## Day 1 - 27/8: Mapping and Navigation
 * Learning Objectives for the day: 
   1. Understanding basics and creation of metric and topological mapping
   1. Get to know the challenges and solution of 4D (i.e. temporal) mapping
@@ -23,24 +25,28 @@ The schedule is available [here](https://docs.google.com/spreadsheets/d/1nEpX0Xc
 * [[Lecture materials 1]]
 * [[Tutorial materials 1]]
 
-## Day 2 - 29/8: Scheduling and Execution
+## Day 2 - 28/8: Scheduling and Execution
 * Learning Objectives for the day: 
   1. schedule task
   1. creating routines
 * [[Lecture materials 2]]
 * [[Tutorial materials 2]]
 
-## Day 3 - 30/8: Computer Vision 
+## Day 3 - 29/8: Computer Vision 
 * Learning Objectives for the day: 
   1. 
 * [[Lecture materials 3]]
 * [[Tutorial materials 3]]
 
-## Day 4 - 31/8: People tracking and Activities
+## Day 4 - 30/8: People tracking and Activities
 * Learning Objectives for the day: 
   1. 
 * [[Lecture materials 4]]
 * [[Tutorial materials 4]]
 
-## Day 5 - 1/5: Sightseeing, Hacking, and Demonstration
+## Day 5 - 31/8: Sightseeing, Hacking, and Demonstration
+* Morning opportunity to go sightseeing
+* Afternoon, finalising implementation of tasks in teams
+* around 16:00, demonstration by groups of achievements
+
 
