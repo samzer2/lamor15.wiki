@@ -24,10 +24,23 @@ The schedule is available [here](https://docs.google.com/spreadsheets/d/1nEpX0Xc
 * [[Tutorial materials 1]]
 
 ## Day 2 - 29/8: Scheduling and Execution
+* Learning Objectives for the day: 
+  1. schedule task
+  1. creating routines
+* [[Lecture materials 2]]
+* [[Tutorial materials 2]]
 
 ## Day 3 - 30/8: Computer Vision 
+* Learning Objectives for the day: 
+  1. 
+* [[Lecture materials 3]]
+* [[Tutorial materials 3]]
 
 ## Day 4 - 31/8: People tracking and Activities
+* Learning Objectives for the day: 
+  1. 
+* [[Lecture materials 4]]
+* [[Tutorial materials 4]]
 
-## Day 5 - 1/5: Sightseeing and Hacking
+## Day 5 - 1/5: Sightseeing, Hacking, and Demonstration
 
