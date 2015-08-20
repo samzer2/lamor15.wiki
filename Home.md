@@ -71,3 +71,4 @@ You will be working together in the team to implement one of a number of [[possi
 # Photos / Social Media
 
 If you take any pictures during the summer school that you're happy to share, either send them to marc@hanheide.net, or let me know a link to download them. If you use Twitter, Facebook, or Instagram, please hash-tag with [#LAMoR15](https://twitter.com/hashtag/LAMoR15). 
+An album of collected photos is [here](https://goo.gl/photos/miSbTDJwQLhaUcLQ8)
