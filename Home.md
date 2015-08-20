@@ -49,4 +49,9 @@ You will be working together to implement challenging tasks (in C++ or Python), 
 * Afternoon, finalising implementation of tasks in teams
 * around 16:00, demonstration by groups of achievements
 
+## (Day 6 - 1/9: Free)
+* Participants *not* staying on for ECMR to depart
+
+## (Day 7 - 2/9: First day of ECMR)
+* 17:30 ECMR welcome reception with robot demonstrations and posters from LAMoR teams.
 
