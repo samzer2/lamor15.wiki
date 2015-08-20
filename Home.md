@@ -10,10 +10,24 @@ Make sure you read the [general information](https://docs.google.com/document/d/
 
 ![](wiki/map.png)
 
-## Schedule
+# Schedule
 
 The schedule is available [here](https://docs.google.com/spreadsheets/d/1nEpX0Xc6jtl5pbOWdZbIe5l36X_87pChJPEqpAbDcbg/pubhtml?gid=0&single=true).
 
-# Lectures
+## Day 1 - 28/8: Mapping and Navigation
+* Learning Objectives for the day: 
+  1. Understanding basics and creation of metric and topological mapping
+  1. Get to know the challenges and solution of 4D (i.e. temporal) mapping
+  1. Navigate in those maps
+  1. Understand, create, and visualise "meta rooms" to perceive the dynamic environment
+* [[Lecture materials 1]]
+* [[Tutorial materials 1]]
 
+## Day 2 - 29/8: Scheduling and Execution
+
+## Day 3 - 30/8: Computer Vision 
+
+## Day 4 - 31/8: People tracking and Activities
+
+## Day 5 - 1/5: Sightseeing and Hacking
 
