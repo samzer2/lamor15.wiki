@@ -14,7 +14,7 @@ Make sure you read the [general information](https://docs.google.com/document/d/
 
 Make sure you accomplish the setup detailed on the "[[Individual Computer Setup]]" page prior to coming to Lincoln.
 
-# Schedule
+# Programme
 
 The school's programme is composed of morning research presentations by leading academics in their fields, followed by hands-on programming tutorials to get to know the software components being used to program the robots. The afternoons are dedicated to programming in teams to solve tasks on the robot during the course of the summer school. In these teams of 6-7 you will be working with one of four mobile Scitos G5 platform, equipped with two Kinect sensors, SICK Laser Scanner, Touch screen, pan-tilt camera, speakers, microphone, an actuated head for human-robot interaction, and a differential drive to go about. 
 
