@@ -33,6 +33,7 @@ You will be working together in the team to implement one of a number of [[possi
   1. Understand, create, and visualise "meta rooms" to perceive the dynamic environment
 * [[Lecture materials 1]]
 * [[Tutorial materials 1]]
+* Social event: Pub quiz at the [tower bars](https://goo.gl/maps/S1gDL) starting at 18.00. If you want to eat there as well, please arrive around 17.30 as their kitchen will close at 18.00.
 
 ## Day 2 - 28/8: Scheduling and Execution
 * Learning Objectives for the day: 
@@ -40,18 +41,21 @@ You will be working together in the team to implement one of a number of [[possi
   1. creating routines
 * [[Lecture materials 2]]
 * [[Tutorial materials 2]]
+* Social event: Football, badminton, and table tennis at the [sports centre](https://goo.gl/maps/VwPcK) starting from 19.00. Please dress to the occasion.
 
 ## Day 3 - 29/8: Computer Vision 
 * Learning Objectives for the day: 
   1. 
 * [[Lecture materials 3]]
 * [[Tutorial materials 3]]
+* Social event: Social dinner at the [Wig & Mitre](https://goo.gl/maps/MwOz6) starting 19.00. The distance might seem short but includes a rather steep hill, please allow some extra time for that.
 
 ## Day 4 - 30/8: People tracking and Activities
 * Learning Objectives for the day: 
   1. 
 * [[Lecture materials 4]]
 * [[Tutorial materials 4]]
+* Social event: Self organised night out to explore the city's night life.
 
 ## Day 5 - 31/8: Sightseeing, Hacking, and Demonstration
 * Morning opportunity to go sightseeing
