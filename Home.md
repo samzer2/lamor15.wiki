@@ -4,6 +4,9 @@
 
 Make sure you read the [general information](https://docs.google.com/document/d/1MWQXMtVZbvM8vuXgolkllLxmb2_4HYFWMdcbMKHt4-0/pub) for participants about accommodation, travel, etc.
 
+
+For online help [![join the chat at https://gitter.im/strands-project/lamor15](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/strands-project/lamor15?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 ## Map
 
 [Google Map of all relevant places](https://www.google.com/maps/d/embed?mid=z6XG8OR_zLGs.kbwKNszasUZQ)
@@ -60,4 +63,3 @@ You will be working together in the team to implement one of a number of [[possi
 
 ## (Day 7 - 2/9: First day of ECMR)
 * 17:30 ECMR welcome reception with robot demonstrations and posters from LAMoR teams.
-
