@@ -8,5 +8,5 @@ Make sure you read the [general information](https://docs.google.com/document/d/
 
 [Google Map of all relevant places](https://www.google.com/maps/d/embed?mid=z6XG8OR_zLGs.kbwKNszasUZQ)
 
-![](map.png)
+![](wiki/map.png)
 
