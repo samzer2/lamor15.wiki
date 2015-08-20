@@ -1,0 +1,1 @@
+**Welcome to the STRANDS Summer School on "Long-term Autonomy for Mobile Robots" (LAMoR)**
