@@ -52,7 +52,11 @@ You will be working together in the team to implement one of a number of [[possi
 
 ## Day 4 - 30/8: People tracking and Activities
 * Learning Objectives for the day: 
-  1. 
+  1. using and customising the people tracker
+  1. using the qsr_lib to generate QSRs of arbitrary objects offline
+  1. adding a new QSR to the qsr_lib
+  1. using the online_qtc_creator and understanding QTC
+  1. creating a node that generates QRSs between people
 * [[Lecture materials 4]]
 * [[Tutorial materials 4]]
 * Social event: Self organised night out to explore the city's night life.
