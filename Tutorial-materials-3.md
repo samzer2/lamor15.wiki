@@ -60,7 +60,13 @@ To create a textured mesh model to be e.g. loaded into meshlab:
 * Press 'e' to create textures
   ![](images/object-texturing-01.png)
 * Press 'e' again to store the textured model
-* Use the mouse to move the model, and press 'r' to switch to rotation mode.  
+* Use the mouse to move the model, and press 'r' to switch to rotation mode.
+* Files will be stored in:
+```
+data/textured_mesh.mtl
+data/textured_mesh.obj
+data/textured_mesh.png
+```
 
 ## Trouble shooting
 * If you press any of the buttons in the wrong order, just restart.
