@@ -41,7 +41,7 @@ sudo make install (optional)
   TODO INSERT IMAGE modeling-07, modeling 08
 * Press "Store for Recognizer": saves the point clouds in a format for object recognition. You will be asked for an model name.
 * Press "Store for Tracker": save a different model suitable for tracking
-* If the 3d point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
+* If the 3D point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
 
 ### Configuration options:
 * Set data folder and model name:  
@@ -52,4 +52,4 @@ sudo make install (optional)
 ## Trouble shooting
 * If you press any of the buttons in the wrong order, just restart.
 * If you do not get an image, there is a problem with the OpenNI device driver.
-Check the file `/etc/openni/GlobalDefaults.ini`, set UsbInterface=2 (i.e. BULK).
+Check the file `/etc/openni/GlobalDefaults.ini`, set `UsbInterface=2` (i.e. BULK).
