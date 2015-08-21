@@ -25,20 +25,22 @@ sudo make install (optional)
 * Press "Camera Start": You should now see the camera image  
   ![](images/object-modeling-01.png)
 * Press "ROI Set" + click on the flat surface next to the object  
-  TODO INSERT IMAGE modeling-02
+  ![](images/object-modeling-02.png)
 * Press Tracker Start: you now see the tracking quality bar top left  
-  TODO INSERT IMAGE modeling-03
+  ![](images/object-modeling-03.png)
 * Rotate 360 degrees, the program will generate a number of keyframes.  
   **IMPORTANT:** Do not touch the object itself while moving it.  
-  TODO INSERT IMAGE modeling-04, modeling-05
+  ![](images/object-modeling-04.png)
+  ![](images/object-modeling-05.png)
 * Press "Tracker Stop"
 * Press "Camera Stop"
 * Press "Pose Optimize" (optional): bundle adjustment of all cameras (be patient!)
 * Press "Object Segment": The object should already be segmented correctly thanks to the ROI set previously  
-  TODO INSERT IMAGE modeling-06
+  ![](images/object-modeling-06.png)
   You can check segmentation (< > buttons), and you can click to wrong segmentations (undo) or add areas.
 * Press "Object ...Ok"  
-  TODO INSERT IMAGE modeling-07, modeling 08
+  ![](images/object-modeling-07.png)
+  ![](images/object-modeling-08.png)
 * Press "Store for Recognizer": saves the point clouds in a format for object recognition. You will be asked for an model name.
 * Press "Store for Tracker": save a different model suitable for tracking
 * If the 3D point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
