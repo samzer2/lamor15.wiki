@@ -19,6 +19,8 @@ Make sure you accomplish the setup detailed on the "[[Individual Computer Setup]
 
 As we'll be working in teams, it is recommended to have a [github.com](https://github.com/) account. This will help you to obtain the tutorial material and to collaborate with your team.
 
+#[[Working with the STRANDS robots]]
+
 # Programme
 
 The [school's programme](https://docs.google.com/spreadsheets/d/1nEpX0Xc6jtl5pbOWdZbIe5l36X_87pChJPEqpAbDcbg/pubhtml?gid=0&single=true) is composed of morning research presentations by leading academics in their fields, followed by hands-on programming tutorials to get to know the software components being used to program the robots. The afternoons are dedicated to programming in teams to solve tasks on the robot during the course of the summer school. In these teams of 6-7 you will be working with one of four mobile Scitos G5 platform, equipped with two Kinect sensors, SICK Laser Scanner, Touch screen, pan-tilt camera, speakers, microphone, an actuated head for human-robot interaction, and a differential drive to go about. 
