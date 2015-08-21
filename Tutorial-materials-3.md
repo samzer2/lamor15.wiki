@@ -51,6 +51,17 @@ sudo make install (optional)
 * Configure number of keyfames to be selected using a camera rotation and a camera translation threshold:  
   (File -> Preferences -> Settings -> Min. delta angle, Min. delta camera distance)
 
+## Creating a mesh model
+To create a textured mesh model to be e.g. loaded into meshlab:
+* `bin/texturing_cmd data -model-name modelname.pcd -poisson-crop 1`
+  **IMPORTANT:** Do not add directory names, as this command assumes to find:
+  `./data/models/modelname.pcd` and `./data/recognition_structure/modelname.pcd`
+* After some time you see the mesh model (from below) in grey
+* Press 'e' to create textures
+  ![](images/object-texturing-01.png)
+* Press 'e' again to store the textured model
+* Use the mouse to move the model, and press 'r' to switch to rotation mode.  
+
 ## Trouble shooting
 * If you press any of the buttons in the wrong order, just restart.
 * If you do not get an image, there is a problem with the OpenNI device driver.
