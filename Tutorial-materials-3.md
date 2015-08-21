@@ -1,4 +1,8 @@
 # Object modelling
+First you have to model all the objects you want to recognise later. You use an offline tool for this, the RTM Toolbox.
+
+[[TODO:]] place tar file
+
 ## Install RTM Toolbox
 ### Dependencies
 * Qt 4 (http://qt-project.org/) 
@@ -76,8 +80,12 @@ bin/rtmtObjectTracker-mono -l 0 -m data/modelname.ao
 This uses a monocular camera (e.g. webcam), _not_ the Asus. Option `-l` selects the camera number.  
   ![](images/object-tracking-01.png)
 
-
 ## Trouble shooting
 * If you press any of the buttons in the wrong order, just restart.
 * If you do not get an image, there is a problem with the OpenNI device driver.
 Check the file `/etc/openni/GlobalDefaults.ini`, set `UsbInterface=2` (i.e. BULK).
+
+# Object recognition
+With the models created above you can now call the object recognition service within the STRANDS system.
+
+[[TODO:]] continue with ROS stuff
