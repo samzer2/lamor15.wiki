@@ -63,10 +63,19 @@ To create a textured mesh model to be e.g. loaded into meshlab:
 * Use the mouse to move the model, and press 'r' to switch to rotation mode.
 * Files will be stored in:
 ```
-data/textured_mesh.mtl
-data/textured_mesh.obj
-data/textured_mesh.png
+./data/textured_mesh.mtl
+./data/textured_mesh.obj
+./data/textured_mesh.png
 ```
+
+## Tracking an object
+You can quickly test the model you just created by calling:
+```
+bin/rtmtObjectTracker-mono -l 0 -m data/modelname.ao
+```
+This uses a monocular camera (e.g. webcam), _not_ the Asus. Option `-l` selects the camera number.  
+  ![](images/object-tracking-01.png)
+
 
 ## Trouble shooting
 * If you press any of the buttons in the wrong order, just restart.
