@@ -28,16 +28,17 @@ sudo make install (optional)
   TODO INSERT IMAGE modeling-02
 * Press Tracker Start: you now see the tracking quality bar top left  
   TODO INSERT IMAGE modeling-03
-* Rotate 360 degrees, the program will generate a number of keyframes. **IMPORTANT:** Do not touch the object itself while moving it.  
+* Rotate 360 degrees, the program will generate a number of keyframes.  
+  **IMPORTANT:** Do not touch the object itself while moving it.  
   TODO INSERT IMAGE modeling-04, modeling-05
 * Press "Tracker Stop"
 * Press "Camera Stop"
 * Press "Pose Optimize" (optional): bundle adjustment of all cameras (be patient!)
-* Press "Object Segment": The object should already be segmented correctly thanks to the ROI previously  
+* Press "Object Segment": The object should already be segmented correctly thanks to the ROI set previously  
   TODO INSERT IMAGE modeling-06
-    click to the object, 
-    check segmentation (< > buttons), 
-    click to wrong segmentations (undo) or add areas
+  You can check segmentation (< > buttons), and you can click to wrong segmentations (undo) or add areas.
+* Press "Object ...Ok"  
+  TODO INSERT IMAGE modeling-07, modeling 08
 * Press "Store for Recognizer": saves the point clouds in a format for object recognition. You will be asked for an model name.
 * Press "Store for Tracker": save a different model suitable for tracking
 * If the 3d point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
@@ -49,4 +50,6 @@ sudo make install (optional)
   (File -> Preferences -> Settings -> Min. delta angle, Min. delta camera distance)
 
 ## Trouble shooting
-If the OpenNI device is not recognized check the USB configuration in "/etc/openni/GlobalDefaults.ini" (FW/BULK)
+* If you press any of the buttons in the wrong order, just restart.
+* If you do not get an image, there is a problem with the OpenNI device driver.
+Check the file `/etc/openni/GlobalDefaults.ini`, set UsbInterface=2 (i.e. BULK).
