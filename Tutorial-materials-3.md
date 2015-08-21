@@ -1,4 +1,4 @@
-# Object modeling
+# Object modelling
 ## Install RTM Toolbox
 ### Dependencies
 * Qt 4 (http://qt-project.org/) 
@@ -19,7 +19,7 @@ cmake ..
 make 
 sudo make install (optional) 
 ```
-## Modeling an object
+## Modelling an object
 * Place the object on a flat surface on a newspaper or something similar. This allows you to rotate the object without touching it. The texture on the newspaper also helps view registration.
 * Start the modelling tool: bin/rtmtModelling-oni
 * Press "Camera Start": You should now see the camera image  
