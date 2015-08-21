@@ -23,7 +23,7 @@ sudo make install (optional)
 * Place the object on a flat surface on a newspaper or something similar. This allows you to rotate the object without touching it. The texture on the newspaper also helps view registration.
 * Start the modelling tool: bin/rtmtModelling-oni
 * Press "Camera Start": You should now see the camera image  
-  TODO INSERT IMAGE modeling-01
+  ![](images/object-modeling-01.png)
 * Press "ROI Set" + click on the flat surface next to the object  
   TODO INSERT IMAGE modeling-02
 * Press Tracker Start: you now see the tracking quality bar top left  
