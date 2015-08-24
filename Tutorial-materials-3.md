@@ -64,7 +64,7 @@ First you have to model all the objects you want to recognise later. You use an 
 
 ## Creating a mesh model (optional)
 To create a textured mesh model to be e.g. loaded into meshlab:
-* `~/somewhere/v4r/bin/texturing_cmd data -model-name modelname.pcd -poisson-crop 1`
+* `~/somewhere/v4r/bin/texturing_cmd data -model-name modelname.pcd -poisson-crop 1`  
   **IMPORTANT:** Do not add directory names, as this command assumes to find:
   `./data/models/modelname.pcd` and `./data/recognition_structure/modelname.pcd`
 * After some time you see the mesh model (from below) in grey
