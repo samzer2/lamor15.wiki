@@ -1,5 +1,5 @@
 # Overview
-In this tutorial you will learn how to model a 3D object by rotating it in front of an RGBD camera. You will then learn to use a ROS service to recognise modelled objects.
+In this tutorial you will learn how to recognise trained 3D object models. You will first model objects by rotating them in front of an RGB-D camera. These objects can then be recognised by a recognition component via a ROS service call. You will also learn how much you can (or can't) trust recogniser responses.
 
 This tutorial requires installation of a specific vision library, which is part of the STRANDS repositories.
 
