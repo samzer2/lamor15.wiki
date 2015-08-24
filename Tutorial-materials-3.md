@@ -1,3 +1,6 @@
+# Overview
+In this tutorial you will learn how to model a 3D object by rotating it in front of an RGBD camera. You will then learn to use a ROS service to recognise modelled objects.
+
 # The V4R (Vision for Robotics) library
 This library is part of the STRANDS repositories 'https://github.com/strands-project/v4r'. The library itself is independent of ROS, so it is built outside ROS catkin. There are wrappers for ROS 'https://github.com/strands-project/v4r_ros_wrappers', which are part of the normal catkin workspace.
 
@@ -10,10 +13,10 @@ This library is part of the STRANDS repositories 'https://github.com/strands-pro
 * Ceres Solver 1.9.0 (http://ceres-solver.org/) 
 * OpenGL GLSL mathematics (libglm-dev)
 
-## Installation of V4R
-Clone 'https://github.com/strands-project/v4r' somewhere on your computer, e.g. `~/v4r/') and build using cmake:
+## Installation
+Clone 'https://github.com/strands-project/v4r' somewhere on your computer, e.g. `~/somewhere/v4r/') and build using cmake:
 ```
-cd ~
+cd ~/somewhere
 git clone 'https://github.com/strands-project/v4r'
 cd v4r
 mkdir build
@@ -26,12 +29,6 @@ sudo make install (optional)
 # Object modelling
 First you have to model all the objects you want to recognise later. You use an offline tool for this, the RTM Toolbox.
 
-[[TODO:]] place tar file
-
-## Install RTM Toolbox
-
-
-## Modelling an object
 * Place the object on a flat surface on a newspaper or something similar. This allows you to rotate the object without touching it. The texture on the newspaper also helps view registration.
 * Start the modelling tool: bin/rtmtModelling-oni
 * Press "Camera Start": You should now see the camera image  
@@ -57,13 +54,13 @@ First you have to model all the objects you want to recognise later. You use an 
 * Press "Store for Tracker": save a different model suitable for tracking
 * If the 3D point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
 
-### Configuration options:
+## Configuration options:
 * Set data folder and model name:  
   (File -> Preferences -> Settings -> Path and model name)
 * Configure number of keyfames to be selected using a camera rotation and a camera translation threshold:  
   (File -> Preferences -> Settings -> Min. delta angle, Min. delta camera distance)
 
-## Creating a mesh model
+## Creating a mesh model (optional)
 To create a textured mesh model to be e.g. loaded into meshlab:
 * `bin/texturing_cmd data -model-name modelname.pcd -poisson-crop 1`
   **IMPORTANT:** Do not add directory names, as this command assumes to find:
@@ -80,7 +77,7 @@ To create a textured mesh model to be e.g. loaded into meshlab:
 ./data/textured_mesh.png
 ```
 
-## Tracking an object
+## Tracking an object (optional)
 You can quickly test the model you just created by calling:
 ```
 bin/rtmtObjectTracker-mono -l 0 -m data/modelname.ao
