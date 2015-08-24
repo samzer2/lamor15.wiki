@@ -1,10 +1,7 @@
-# Object modelling
-First you have to model all the objects you want to recognise later. You use an offline tool for this, the RTM Toolbox.
+# The V4R (Vision for Robotics) library
+This library is part of the STRANDS repositories 'https://github.com/strands-project/v4r'. The library itself is independent of ROS, so it is built outside ROS catkin. There are wrappers for ROS 'https://github.com/strands-project/v4r_ros_wrappers', which are part of the normal catkin workspace.
 
-[[TODO:]] place tar file
-
-## Install RTM Toolbox
-### Dependencies
+## Dependencies
 * Qt 4 (http://qt-project.org/) 
 * Boost (http://www.boost.org/) 
 * Point Cloud Library 1.7.x (http://pointclouds.org/) 
@@ -13,16 +10,27 @@ First you have to model all the objects you want to recognise later. You use an 
 * Ceres Solver 1.9.0 (http://ceres-solver.org/) 
 * OpenGL GLSL mathematics (libglm-dev)
 
-### Compiling
+## Installation of V4R
+Clone 'https://github.com/strands-project/v4r' somewhere on your computer, e.g. `~/v4r/') and build using cmake:
 ```
-tar -xvzf RTMT.tgz
-cd RTMT 
-mkdir build 
-cd build 
-cmake .. 
-make 
-sudo make install (optional) 
+cd ~
+git clone 'https://github.com/strands-project/v4r'
+cd v4r
+mkdir build
+cd build
+cmake ..
+make
+sudo make install (optional)
 ```
+
+# Object modelling
+First you have to model all the objects you want to recognise later. You use an offline tool for this, the RTM Toolbox.
+
+[[TODO:]] place tar file
+
+## Install RTM Toolbox
+
+
 ## Modelling an object
 * Place the object on a flat surface on a newspaper or something similar. This allows you to rotate the object without touching it. The texture on the newspaper also helps view registration.
 * Start the modelling tool: bin/rtmtModelling-oni
