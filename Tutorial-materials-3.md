@@ -105,4 +105,4 @@ terminate called after throwing an instance of 'flann::FLANNException'
 [recognition_service-2] process has died [pid 17534, exit code -6, cmd /home/mz/work/STRANDS/code/catkin_ws/devel/lib/singleview_object_recognizer/recognition_service __name:=recognition_service __log:=/home/mz/.ros/log/61fb16b8-4afc-11e5-801d-503f56004d09/recognition_service-2.log].
 log file: /home/mz/.ros/log/61fb16b8-4afc-11e5-801d-503f56004d09/recognition_service-2*.log
 ```
-locate the file `sift_flann.idx`, probably right in your catkin workspace, and remove it.
+locate the file `sift_flann.idx`, probably right in your catkin workspace or in `~/.ros`, and remove it.
