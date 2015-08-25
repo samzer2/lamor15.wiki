@@ -57,7 +57,40 @@ For more basic ROS commands please have a look at [the tutorials](http://wiki.ro
 
 ### Starting the simulator
 
-TODO: Needs simulation environment to be merged.
+* Starting morse:
+
+ ```
+roslaunch strands_morse uol_bl_morse.launch
+ ```
+
+ this will start the default summer school environment which resembles the location of the school.
+
+* Starting the simulator in fast (wireframe) mode:
+
+ ```
+roslaunch strands_morse uol_bl_morse.launch env:=uol_bl_fast
+ ```
+
+ this does not allow to use openni but is considerably faster
+
+* Starting the simulator with the human model
+
+ ```
+roslaunch strands_morse uol_bl_morse.launch env:=uol_bl_human
+ ```
+
+ or
+
+ ```
+roslaunch strands_morse uol_bl_morse.launch env:=uol_bl_human_fast
+ ```
+
+ for the fast mode. The human can be controlled via the WASD.
+
+* The robot is controlled with the arrow keys.
+* To switch between human control and moving the camera via WASD through the environment, press `F5`
+* Holding `Ctrl` and moving the mouse rotates the camera
+* Press `F11` to reset robot and human to their start positions
 
 ### Tmux
 
