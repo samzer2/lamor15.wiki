@@ -11,13 +11,36 @@
 # Changes for LAMoR
 
 ## Bob 
-* created users
+* Created users on all PCs
+     * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
+     * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
+
 * removed `http_proxy` from `/etc/environment`, `.bashrc`, and in the GUI
+
+## Betty
+* Created users on all PCs
+     * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
+     * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
+
+## Linda
+* Created users on all PCs
+     * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
+     * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
 
 ## Lucie
 * installed `openssh-server` on side-PC
 * installed dnsmasq
 * set up routed network 
+
+* Created users on all PCs
+     * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
+     * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
+
+* put all hosts in all `/etc/hosts`
+     * `lucie01` in lucie02
+     * `lucie02` in lucie01
+
+* installed vim `sudo apt-get install vim` in lucie02
 
 
 # Overall setup 
