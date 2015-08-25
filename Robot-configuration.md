@@ -32,3 +32,4 @@
 * enable ip-forwarding in `/etc/sysctl.conf`
 * setup NFS for `lamor` user only: https://gist.github.com/marc-hanheide/ad621dd978c0a8b7bc43
 * create VPN setup for `lamor` user: https://github.com/strands-project/strands_management/wiki/Robot-VPN-to-connect-from-Desktop-PCs-and-Laptops
+* put env variables in `lamor`'s `.bashrc`
