@@ -11,7 +11,14 @@
 # Changes for LAMoR
 
 ## Bob 
+* created users
 * removed `http_proxy` from `/etc/environment`, `.bashrc`, and in the GUI
+
+## Lucie
+* installed `openssh-server` on side-PC
+* installed dnsmasq
+* set up routed network 
+
 
 # Overall setup 
 (not all need to be done on all machines, some are set up already)
