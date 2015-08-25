@@ -123,4 +123,4 @@ TODO: Once tested with new version of library, write tutorial.
 
 # References
 
-[[QSRs_survey.pdf]]
+[Chen, J., Cohn, A. G., Liu, D., Wang, S., Ouyang, J., & Yu, Q. (2013). A survey of qualitative spatial representations. The Knowledge Engineering Review, 30(01), 106-136.](wiki/QSRs_survey.pdf)
