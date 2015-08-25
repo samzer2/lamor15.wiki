@@ -14,6 +14,8 @@ This library is part of the STRANDS repositories 'https://github.com/strands-pro
 * OpenCV 2.x (http://opencv.org/) 
 * Ceres Solver 1.9.0 (http://ceres-solver.org/) 
 * OpenGL GLSL mathematics (libglm-dev)
+* GLEW - The OpenGL Extension Wrangler Library (libglew-dev)
+* libraries for sparse matrices computations (libsuitesparse-dev)
 
 ## Installation
 Clone 'https://github.com/strands-project/v4r' somewhere on your computer, e.g. `~/somewhere/v4r/') and build using cmake:
