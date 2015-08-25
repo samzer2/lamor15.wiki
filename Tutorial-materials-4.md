@@ -8,7 +8,32 @@ A short video explaining how it works, can be found [here](https://www.youtube.c
 
 ### Using the emulator in simulation
 
-TODO: Write instructions once launch files and sim is finished.
+Starting the people tracker emulator in simulation requires the simulator to be running a human environment:
+
+```
+roslaunch strands_morse uol_bl_morse.launch env:=uol_bl_human
+```
+
+for the full simulation or
+
+```
+roslaunch strands_morse uol_bl_morse.launch env:=uol_bl_human_fast
+```
+
+for the fast wireframe mode. In the fast mode, the human can be seen everywhere in the environment, whereas in the normal mode the robot can only see the human when its camera can see it.
+In additiobn to the simulator, run the navigation
+
+```
+roslaunch strands_morse uol_bl_nav2d.launch
+```
+
+When both of it is running, you can launch the emulator:
+
+```
+rosrun people_tracker_emulator posestamped_to_ppl_tracker_msgs.py
+```
+
+Please see below for a description of the provided output and the visualisations.
 
 ### Using the people tracker on the robot
 
@@ -28,8 +53,8 @@ In the following the most important parameters:
 ### Provided output
 
 The tracker publishes the following:
-* `pose`: A `geometry_msgs/PoseStamped` for the clostes person.
-* `pose_array`: A `geometry_msgs/PoseArray` for all detections.
+* `pose`: A `geometry_msgs/PoseStamped` for the clostes person. Orientations are based on velocity and therefore undefined for standing people.
+* `pose_array`: A `geometry_msgs/PoseArray` for all detections. Orientations are based on velocity and therefore undefined for standing people.
 * `people`: A `people_msgs/People` for all detections. Can be used for layerd costmaps.
 * `marker_array`: A `visualization_msgs/MarkerArray` showing little stick figures for every detection. Figures are orient according to the direction of velocity.
 * `positions`: A `bayes_people_tracker/PeopleTracker` message. See below. 
@@ -45,6 +70,12 @@ float64 min_distance_angle # The angle according to the minimal distance.
 ```
 
 The poses will be published in a given `target_frame` (see below) but the distances and angles will always be relative to the robot in the `/base_link` tf frame.
+
+### Visualising the output
+
+![Tracker visualisation](images/tracker_rviz.png)
+
+The tracker provides a pose array which gives you the position and orientation of the human (green arrow) and a a marker array visualising the human position with a stick figure. The can easily beadded in rviz to achieven above visualisation.
 
 ### Configuring the tracker
 
@@ -117,9 +148,19 @@ pos.z
 ```
 The message is parsed for all occurrences of the `pos` identifier and the result is published as a `PoseArray`.
 
-## QTC and the online_qtc_creator
+## QTC and online qtc creation
 
-TODO: Once tested with new version of library, write tutorial.
+QTC comes in many different variants. Here we will focus on two of them:
+
+**QTC Basic (QTC_B) simplified**
+
+![QTC_B Simplified](images/qtcb.png)
+
+**QTC Double Cross (QTC_C) Simplified**
+
+![QTC_C Simplified](images/qtcc.png)
+
+See [slides](https://docs.google.com/presentation/d/1AaWjZiCZJ6Ifodrce542cdcqc7NAFcYhLLAJ4iQOVp8/pub?start=true&loop=false&delayms=3000) for recap of tutorial and brief overview of how it works.
 
 # References
 
