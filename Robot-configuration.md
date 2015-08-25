@@ -24,3 +24,4 @@
 * enable dnsmasq with non-dhcp config: https://gist.github.com/marc-hanheide/4b07d3963ad2031e2696
 * enable ip-forwarding in `/etc/sysctl.conf`
 * setup NFS for `lamor` user only: https://gist.github.com/marc-hanheide/ad621dd978c0a8b7bc43
+* create VPN setup for `lamor` user
