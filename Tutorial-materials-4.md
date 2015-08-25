@@ -120,3 +120,7 @@ The message is parsed for all occurrences of the `pos` identifier and the result
 ## QTC and the online_qtc_creator
 
 TODO: Once tested with new version of library, write tutorial.
+
+# References
+
+[[QSRs_survey.pdf]]
