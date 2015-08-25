@@ -21,7 +21,7 @@ roslaunch strands_morse uol_bl_morse.launch env:=uol_bl_human_fast
 ```
 
 for the fast wireframe mode. In the fast mode, the human can be seen everywhere in the environment, whereas in the normal mode the robot can only see the human when its camera can see it.
-In additiobn to the simulator, run the navigation
+In addition to the simulator, run the navigation
 
 ```
 roslaunch strands_morse uol_bl_nav2d.launch
@@ -75,7 +75,7 @@ The poses will be published in a given `target_frame` (see below) but the distan
 
 ![Tracker visualisation](images/tracker_rviz.png)
 
-The tracker provides a pose array which gives you the position and orientation of the human (green arrow) and a a marker array visualising the human position with a stick figure. The can easily beadded in rviz to achieven above visualisation.
+The tracker provides a pose array which gives you the position and orientation of the human (green arrow) and a a marker array visualising the human position with a stick figure. The can easily be added in rviz to achieve above visualisation.
 
 ### Configuring the tracker
 
@@ -83,20 +83,20 @@ The people tracker uses sensor fusion to achieve the best possible results. Addi
 
 ```
 bayes_people_tracker:
-    filter_type: "UKF"                                         # The Kalman filter type: EKF = Extended Kalman Filter, UKF = Uncented Kalman Filter
+    filter_type: "UKF"                                         # The Kalman filter type: EKF = Extended Kalman Filter, UKF = Unscented Kalman Filter
     cv_noise_params:                                           # The noise for the constant velocity prediction model
         x: 1.4
         y: 1.4
     detectors:                                                 # Add detectors under this namespace
         upper_body_detector:                                   # Name of detector (used internally to identify them). Has to be unique.
             topic: "/upper_body_detector/bounding_box_centres" # The topic on which the geometry_msgs/PoseArray is published
-            cartesian_noise_params:                            # The noise for the cartesian observation model
+            cartesian_noise_params:                            # The noise for the Cartesian observation model
                 x: 0.5
                 y: 0.5
-            matching_algorithm: "NNJPDA"                       # The algorthim to match different detections. NN = Nearest Neighbour, NNJPDA = NN Joint Probability Data Association
+            matching_algorithm: "NNJPDA"                       # The algorithm to match different detections. NN = Nearest Neighbour, NNJPDA = NN Joint Probability Data Association
         leg_detector:                                          # Name of detector (used internally to identify them). Has to be unique.
             topic: "/to_pose_array/leg_detector"               # The topic on which the geometry_msgs/PoseArray is published
-            cartesian_noise_params:                            # The noise for the cartesian observation model
+            cartesian_noise_params:                            # The noise for the Cartesian observation model
                 x: 0.2
                 y: 0.2
             matching_algorithm: "NNJPDA"                       # The algorthim to match different detections. NN = Nearest Neighbour, NNJPDA = NN Joint Probability Data Association
@@ -107,7 +107,7 @@ New detectors are added under the parameter namespace `bayes_people_tracker/dete
 **Tracker Parameters**
 
 The tracker offers two configuration parameters:
-* `filter_type`: This specefies which variant of the Kalman filter to use. Currently, it implements an Extended and an Unscented Kalman filter which can be chosen via `EKF` and `UKF`, respectively.
+* `filter_type`: This specifies which variant of the Kalman filter to use. Currently, it implements an Extended and an Unscented Kalman filter which can be chosen via `EKF` and `UKF`, respectively.
 * `cv_noise_params`: parameter is used for the constant velocity prediction model.
  * specifies the standard deviation of the x and y velocity.
 
