@@ -16,9 +16,9 @@
 # Overall setup 
 (not all need to be done on all machines, some are set up already)
 
-* created user `lamor` and `lamor-admin`
+* create user `lamor` and `lamor-admin`
 * connect to `doranet`
-* enable ip forward for internal PCs: https://gist.github.com/marc-hanheide/4773a963f5f99c6b66d0 (needs to be either `wlan0` or `wlan1` depending on robot
+* enable ip forward for internal PCs: https://gist.github.com/marc-hanheide/4773a963f5f99c6b66d0 (needs to be either `wlan0` or `wlan1` depending on robot)
 * put all hosts in all `/etc/hosts`
 * generate ssh keys for lamor and lamor-admin users (`ssh-keygen -t rsa`), and transfer them between machines: `ssh-add`, then `ssh-copy-id`
 * enable dnsmasq with non-dhcp config: https://gist.github.com/marc-hanheide/4b07d3963ad2031e2696
