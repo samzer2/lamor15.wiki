@@ -60,7 +60,7 @@ First you have to model all the objects you want to recognise later. You use an 
 
 This is a convenient way to model objects with the STRANDS robots. Put the objects on something elevated (a trash can in this case) to bring it within a good distance to the robot's head camera.
 
-![](images/object-modeling-09.jpg)
+![](images/object-modeling-09.png)
 
 ## Configuration options:
 * Set data folder and model name:  
