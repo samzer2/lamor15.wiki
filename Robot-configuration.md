@@ -15,17 +15,29 @@
      * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
      * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
 
-* removed `http_proxy` from `/etc/environment`, `.bashrc`, and in the GUI
+* Removed `http_proxy` from `/etc/environment`, `.bashrc`, and in the GUI
+
+* Generated ssh keys for lamor and lamor-admin users (`ssh-keygen -t rsa`), and transfered them between machines: `ssh-add`, then `ssh-copy-id`
+
+* Updated packages with `sudo apt-get update` and `sudo apt-get upgrade` on *bob* , *bobr* and *bobl*
 
 ## Betty
 * Created users on all PCs
      * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
      * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
 
+* generated ssh keys for lamor and lamor-admin users (`ssh-keygen -t rsa`), and transfered them between machines: `ssh-add`, then `ssh-copy-id`
+
+
+
 ## Linda
 * Created users on all PCs
      * lamor -> `uid=2000(lamor) gid=2000(lamor) groups=2000(lamor)`
      * lamor-admin -> `uid=2001(lamor-admin) gid=2001(lamor-admin) groups=2001(lamor-admin),27(sudo)`
+
+* generated ssh keys for lamor and lamor-admin users (`ssh-keygen -t rsa`), and transfered them between machines: `ssh-add`, then `ssh-copy-id`
+
+* Updated packages with `sudo apt-get update` and `sudo apt-get upgrade` on *linda* , *left-cortex* and *right-cortex*
 
 ## Lucie
 * installed `openssh-server` on side-PC
@@ -42,6 +54,7 @@
 
 * installed vim `sudo apt-get install vim` in lucie02
 
+* generated ssh keys for lamor and lamor-admin users (`ssh-keygen -t rsa`) on `Lucie02`, and transfered them to `Lucie01`: `ssh-add`, then `ssh-copy-id`
 
 # Overall setup 
 (not all need to be done on all machines, some are set up already)
