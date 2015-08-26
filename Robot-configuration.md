@@ -24,6 +24,7 @@
   * main PC `linda`: `192.168.0.100`
   * side PC `left-cortex`: `192.168.0.101`
   * side PC `right-cortex`: `192.168.0.102`
+
 ## Lucie
 * robot network is `10.0.0.0/24`
   * main PC `lucie01`: `10.0.0.1`
