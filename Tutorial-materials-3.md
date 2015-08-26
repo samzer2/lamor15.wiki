@@ -58,7 +58,8 @@ First you have to model all the objects you want to recognise later. You use an 
 * Press "Store for Tracker": save a different model suitable for tracking
 * If the 3D point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
 
-This is a convenient way to model objects with the STRANDS robots. Put the objects on something elevated (a trash can in this case) to bring it within a good distance to the robot's head camera.  
+This is a convenient way to model objects with the STRANDS robots. Put the objects on something elevated (a trash can in this case) to bring it within a good distance to the robot's head camera.
+
 ![](images/object-modeling-09.jpg)
 
 ## Configuration options:
