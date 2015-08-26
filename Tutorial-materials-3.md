@@ -78,6 +78,8 @@ With the models created above you can now call the object recognition service wi
 
 [[TODO:]] continue with ROS stuff
 
+![](images/object-recognition-01.png)
+
 ## Trouble shooting
 * If you get an error like this
 ```
