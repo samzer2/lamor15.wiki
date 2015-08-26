@@ -29,6 +29,22 @@ cmake ..
 make
 sudo make install (optional)
 ```
+Now you can install the STRANDS ros wrappers. Clone v4r_ros_wrappers into your catkin workspace:
+```
+cd my_catkin_ws/src
+git clone https://github.com/strands-project/v4r_ros_wrappers.git
+cd ..
+```
+Then call catkin_make once. If you chose not to install the V4R library (optional point above) you will get an error regarding V4RModules.cmake. This is easy to fix:
+```
+cd my_catkin_ws/build
+ccmake ../src
+```
+Locate the option `V4R_DIR` and set it, according to where you build V4R library, e.g.:
+```
+V4R_DIR   /home/somewhere/v4r/build
+```
+Then call catkin again, and all should now compile fine.
 
 # Object modelling
 First you have to model all the objects you want to recognise later. You use an offline tool for this, the RTM Toolbox.
@@ -75,23 +91,6 @@ Check the file `/etc/openni/GlobalDefaults.ini`, set `UsbInterface=2` (i.e. BULK
 
 # Object recognition
 With the models created above you can now call the object recognition service within the STRANDS system.
-
-Clone the v4r_ros_wrappers into your catkin workspace:
-```
-cd my_catkin_ws/src
-git clone https://github.com/strands-project/v4r_ros_wrappers.git
-cd ..
-```
-Then call catkin_make once. If you chose not to install the V4R library (optional point above) you will get an error regarding V4RModules.cmake. This is easy to fix:
-```
-cd my_catkin_ws/build
-ccmake ../src
-```
-Locate the option `V4R_DIR` and set it, according to where you build V4R library, e.g.:
-```
-V4R_DIR   /home/somewhere/v4r/build
-```
-Then call catkin again, and all should comile fine.
 
 ![](images/object-recognition-01.png)
 
