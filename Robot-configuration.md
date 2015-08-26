@@ -71,3 +71,4 @@
 * setup NFS for `lamor` user only: https://gist.github.com/marc-hanheide/ad621dd978c0a8b7bc43
 * create VPN setup for `lamor` user: https://github.com/strands-project/strands_management/wiki/Robot-VPN-to-connect-from-Desktop-PCs-and-Laptops
 * put env variables in `lamor`'s `.bashrc`
+* install chrony and set it up (onboard: https://gist.github.com/cburbridge/27502dc2ad7f74f0b48e, side PC: https://gist.github.com/cburbridge/12eccdeb3dc2bdb63eb2)
