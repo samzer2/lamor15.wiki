@@ -33,7 +33,7 @@ sudo make install (optional)
 # Object modelling
 First you have to model all the objects you want to recognise later. You use an offline tool for this, the RTM Toolbox.
 
-* Place the object on a flat surface on a newspaper or something similar. This allows you to rotate the object without touching it. The texture on the newspaper also helps view registration.
+* Place the object on a flat surface on a newspaper or something similar. This allows you to rotate the object without touching it. The texture on the newspaper also helps view registration. The pictures below were taken with the object on a turn table, which is the most convenient way of rotating the object.
 * Start the modelling tool: ~/somewhere/v4r/bin/RTMT
 * Press "Camera Start": You should now see the camera image  
   ![](images/object-modeling-01.png)
@@ -57,6 +57,9 @@ First you have to model all the objects you want to recognise later. You use an 
 * Press "Store for Recognizer": saves the point clouds in a format for object recognition. You will be asked for an model name.
 * Press "Store for Tracker": save a different model suitable for tracking
 * If the 3D point cloud visualization is activated +/- can be used to increase/ decrease the size of dots
+
+This is a convenient way to model objects with the STRANDS robots. Put the objects on something elevated (a trash can in this case) to bring it within a good distance to the robot's head camera. 
+  ![](images/object-modeling-09.jpg)
 
 ## Configuration options:
 * Set data folder and model name:  
