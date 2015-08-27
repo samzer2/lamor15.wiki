@@ -18,8 +18,21 @@ For creating the map we are going to use [gmapping](http://wiki.ros.org/gmapping
      `rosrun lamor_bringup sim_start.sh`
 
 1. Once this is started switch to tab 2 (`ctrl`+ b + 2) and press `enter`, this will open a screen like this:
-![You should be seeing a morse screenshot](http://r74i.imgup.net/sim34b8.png)
+![Sim Screen shot](http://i.imgur.com/nj9JSHV.png)
+    
+    Please note that the robot is on the charging station, this is not a coincidence, it is to have all maps zeroed in the charging station.
 
+1. the next step is to start gmapping, open a new tab and run: `rosrun gmapping slam_gmapping`
+
+1. run Rviz, `rviz`
+![Rviz shot](http://i.imgur.com/DwR4E0n.png)
+
+1. click on the morse window and use arrows to navigate the robot, you should see in rviz how the map is being created:
+![Rviz shot](http://i.imgur.com/2swlO70.png)
+
+1. Once you are happy with your map, you can save it running `rosrun map_server map_saver` this will create map.pgm and map.yaml files, but you will notice that this map might be a bit too big fro your liking, you can solve this problem by running `rosrun map_server crop_map map.yaml` this will create cropped.pgm and cropped.yaml the final result should look something like this 
+![map](http://i.imgur.com/CAaEvC1.png)
+you can rename your map as you wish, but don't forget that the image field in the yaml file must correspond to the name (and path if you wish) of your map image.
 
 
 
