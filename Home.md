@@ -33,7 +33,7 @@ You will be working together in the team to implement one of a number of [[possi
   1. Get to know the challenges and solution of 4D (i.e. temporal) mapping
   1. Navigate in those maps
   1. Understand, create, and visualise "meta rooms" to perceive the dynamic environment
-* [[Lecture materials 1]]
+* Lecture materials 1: [Part 1](Robotic Mapping into the Fourth Dimension - Pt1.pdf), [Part 2](Robotic Mapping into the Fourth Dimension - Pt2.pdf)
 * [[Tutorial materials 1]]
 * Social event: Pub quiz at the [tower bars](https://goo.gl/maps/S1gDL) starting at 18.00. If you want to eat there as well, please arrive around 17.30 as their kitchen will close at 18.00.
 

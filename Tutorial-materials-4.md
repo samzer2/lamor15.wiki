@@ -27,7 +27,7 @@ In addition to the simulator, run the navigation
 roslaunch strands_morse uol_bl_nav2d.launch
 ```
 
-When both of it is running, you can launch the emulator:
+When both of are running, you can launch the emulator:
 
 ```
 rosrun people_tracker_emulator posestamped_to_ppl_tracker_msgs.py
@@ -37,24 +37,24 @@ Please see below for a description of the provided output and the visualisations
 
 ### Using the people tracker on the robot
 
-Starting the people on the robot is as easy as running:
+Starting the people tracker on the robot is as easy as running:
 
 ```
-roslaunch perception_people_launch people_tracker_robot.launch
+roslaunch perception_people_launch people_tracker_robot.launch machine:=$HEAD_PC user:=lamor
 ```
 
 In the following the most important parameters:
 
-* `machine` _default = localhost_: Determines on which machine this node should run. Ideally this machine should be connected to the Asus Xtion it uses.
-* `user` _default = ""_: The user used for the ssh connection if machine is not localhost.
+* `machine` _default = localhost_: Determines on which machine this node should run. Ideally this machine should be connected to the Asus Xtion it uses. Use `machine:=$HEAD_PC`
+* `user` _default = ""_: The user used for the ssh connection if machine is not localhost. Use `user:=lamor`
 * `tf_target_frame` _default = /map_: The coordinate system into which the localisations should be transformed
 * `log` _default = false_: Log people and robot locations together with tracking and detection results to message_store database into people_perception collection. Disabled by default because if it is enabled the perception is running continuously.
 
 ### Provided output
 
 The tracker publishes the following:
-* `pose`: A `geometry_msgs/PoseStamped` for the clostes person. Orientations are based on velocity and therefore undefined for standing people.
-* `pose_array`: A `geometry_msgs/PoseArray` for all detections. Orientations are based on velocity and therefore undefined for standing people.
+* `pose`: A `geometry_msgs/PoseStamped` for the clostes person. Orientations are based on velocity and therefore undefined for stationary people.
+* `pose_array`: A `geometry_msgs/PoseArray` for all detections. Orientations are based on velocity and therefore undefined for stationary people.
 * `people`: A `people_msgs/People` for all detections. Can be used for layerd costmaps.
 * `marker_array`: A `visualization_msgs/MarkerArray` showing little stick figures for every detection. Figures are orient according to the direction of velocity.
 * `positions`: A `bayes_people_tracker/PeopleTracker` message. See below. 
