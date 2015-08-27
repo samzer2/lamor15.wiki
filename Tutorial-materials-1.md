@@ -6,10 +6,24 @@ The [strands navigation](https://github.com/strands-project/strands_navigation) 
 
 * **Monitored Navigation Layer** : [This layer](https://github.com/strands-project/strands_navigation/tree/indigo-devel/monitored_navigation) monitors the actions in the action layer and in case of failure it can activate specific [recovery behaviours](https://github.com/strands-project/strands_recovery_behaviours).
 
-* **Topological Navigation Layer** : [This layer](https://github.com/strands-project/strands_navigation/tree/indigo-devel/topological_navigation) connects the different locations in the environment by means of navigation actions and the topology of the environment, to do so it use a *2d map* and a *topological map* that defines locations in the space where the robot can navigate to and the means to reach such locations.
+* **Topological Navigation Layer** : [This layer](https://github.com/strands-project/strands_navigation/tree/indigo-devel/topological_navigation) connects the different locations in the environment by means of navigation actions and the topology of the environment, to do so it use an *occupancy grid map* and a *topological map* that defines locations in the space where the robot can navigate to and the means to reach such locations.
 
-The goal of this tutorial is to show you how to setup a working navigation system, from creating the 2d map to set up the topological navigation system.
+The goal of this tutorial is to show you how to setup a working navigation system, from creating the occupancy grid map to set up the topological navigation system.
 
+# Creating occupancy grid map
+
+For creating the map we are going to use [gmapping](http://wiki.ros.org/gmapping), however you can use maps created with other methods. We are going to see a first example using a simulation.
+
+1. The first step is to launch a simulation, for convenience there is a tmux script in the lamor_bringup package, to run it execute:
+     `rosrun lamor_bringup sim_start.sh`
+
+1. Once this is started switch to tab 2 (`ctrl`+ b + 2) and press `enter`, this will open a screen like this:
+![You should be seeing a morse screenshot](http://r74i.imgup.net/sim34b8.png)
+
+
+
+
+roslaunch topological_utils create_topological_map.launch met_map:=bandl top_map:=bl_sim
 
 
 Local metric map / semantic map
