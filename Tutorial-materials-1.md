@@ -1,3 +1,17 @@
+Using the Strands Navigation System
+=================================
+The [strands navigation](https://github.com/strands-project/strands_navigation) system is composed by three layers of components:
+
+* **Action Layer**: The action layer is where all the navigation actions that the robot could use are, in other words, in this layer you will find the actions that move the robot in the environment, these action could be for example [Docking or Undocking](https://github.com/strands-project/scitos_apps/tree/hydro-devel/scitos_docking), [Door passing](https://github.com/strands-project/strands_apps/tree/indigo-devel/door_pass) or [move base](http://wiki.ros.org/move_base).
+
+* **Monitored Navigation Layer** : [This layer](https://github.com/strands-project/strands_navigation/tree/indigo-devel/monitored_navigation) monitors the actions in the action layer and in case of failure it can activate specific [recovery behaviours](https://github.com/strands-project/strands_recovery_behaviours).
+
+* **Topological Navigation Layer** : [This layer](https://github.com/strands-project/strands_navigation/tree/indigo-devel/topological_navigation) connects the different locations in the environment by means of navigation actions and the topology of the environment, to do so it use a *2d map* and a *topological map* that defines locations in the space where the robot can navigate to and the means to reach such locations.
+
+The goal of this tutorial is to show you how to setup a working navigation system, from creating the 2d map to set up the topological navigation system.
+
+
+
 Local metric map / semantic map
 =================================
 
