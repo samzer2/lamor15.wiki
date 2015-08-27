@@ -70,7 +70,31 @@ This set of nodes allows the creation, calibration, storage and querying of loca
 
 ### Start all the components
 
-* Dependencies:
+* Install dependencies
+
+You need to get the following packages:
+
+```
+sudo apt-get install sudo apt-get install ros-indigo-semantic-map-publisher
+```
+
+```
+sudo apt-get install ros-indigo-metaroom-xml-parser 
+```
+
+```
+sudo apt-get install ros-indigo-scitos-ptu
+```
+
+Also, please create the following folder (this folder should be created automatically, however as a precaution please create it yourself):
+
+```
+mkdir ~/.semanticMap/
+```
+
+
+
+* Run dependencies:
 
 ```
 roslaunch mongodb_store mongodb_store.launch
