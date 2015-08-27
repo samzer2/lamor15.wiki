@@ -34,9 +34,31 @@ For creating the map we are going to use [gmapping](http://wiki.ros.org/gmapping
 ![map](http://i.imgur.com/CAaEvC1.png)
 you can rename your map as you wish, but don't forget that the image field in the yaml file must correspond to the name (and path if you wish) of your map image.
 
+# Creating the Topological Map
+
+**RViz** can be used to edit topological maps on system runtime, one easy way of creating a map is inserting a basic *topological map* and editing it using *RViz*. The Following steps will guide through this process.
+
+1. It is necessary to insert a basic map in the DB and run the navigation system based on it:
+   `rosrun topological_utils insert_map.py $(rospack find topological_utils)/support/empty.tmap topological_map_name environment_name`
 
 
-roslaunch topological_utils create_topological_map.launch met_map:=bandl top_map:=bl_sim
+2. Once this is done you can run **Rviz**, `rosrun rviz rviz` and create two *marker array* interfaces `/topological_node_zones_array` and `/topological_edges_array` optionally an additional *marker array* interface can be created `/topological_nodes_array`. This will allow the visualization of the topological map.
+
+3. After this the map can be edited using interactive markers:
+
+  * **Adding Nodes:** for this objective there is one interactive marker topic called `/name_of_your_map/add_rm_node/update` that will put a green box on top of the robot. Drive the robot where you want to add a new node and press on the green box that will add a node there connected to all close by nodes by a *move_base* action.
+
+  * **Editing Node Position:** with `/name_of_your_map_markers/update`  it is possible to move the waypoints around and change their final goal orientation.
+
+  * **Removing Unnecessary Edges:** to remove edges there is another marker `/name_of_your_map_edges/update` that will allow you to remove edges by pressing on the red arrows.
+
+  * **Change the Influence Zones:** Finally it is possible to change the influence zones with `/name_of_your_map_zones/update` and moving the vertices of such zones around.
+
+## Creating the topological map in simulation
+
+1. Run the tmux script tab by tab until tab 3 `rosrun lamor_bringup sim_start.sh`
+
+1. Afterwards run: `roslaunch topological_utils create_topological_map.launch met_map:=bandl top_map:=bl_sim` or alternatevely you can insert the empty map and run `rosrun lamor_bringup sim_start.sh` Tabs 0, 1, 2, 4
 
 
 Local metric map / semantic map
