@@ -75,7 +75,7 @@ This set of nodes allows the creation, calibration, storage and querying of loca
 You need to get the following packages:
 
 ```
-sudo apt-get install sudo apt-get install ros-indigo-semantic-map-publisher
+sudo apt-get install sudo apt-get install ros-indigo-semantic-map-launcher
 ```
 
 ```
