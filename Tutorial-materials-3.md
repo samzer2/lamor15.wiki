@@ -92,7 +92,7 @@ Check the file `/etc/openni/GlobalDefaults.ini`, set `UsbInterface=2` (i.e. BULK
 # Object recognition
 With the models created above you can now call the object recognition service within the STRANDS system.
 
-![](images/object-recognition-01.png)
+![](images/object-recognition-01.jpg)
 
 ## Trouble shooting
 * If you get an error like this
